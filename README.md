@@ -18,7 +18,7 @@
   <img alt="GSAP 3.15" src="https://img.shields.io/badge/motion-GSAP_3.15-0ae448">
   <img alt="HyperFrames" src="https://img.shields.io/badge/video-HyperFrames-3b6ff5">
   <img alt="Node 22+" src="https://img.shields.io/badge/node-%E2%89%A522-339933">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="LICENSE"><img alt="MITNC-1.0 (MIT + NO CLAUDE)" src="https://img.shields.io/badge/license-MITNC--1.0_%28MIT_%2B_NO_CLAUDE%29-blue"></a>
 </p>
 
 <p align="center">
@@ -153,7 +153,7 @@ Start with **[SKILL.md](SKILL.md)** (the workflow the agent follows), then **[re
 
 ## Credits and licenses
 
-- **Code and docs:** [MIT](LICENSE).
+- **Code and docs:** [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE).
 - **Fonts:** Tinos, Inter and JetBrains Mono are bundled under the SIL Open Font License 1.1, with their license texts in `vendor/fonts/`. Noto Serif SC and Noto Sans SC (OFL) are downloaded at build time, pinned by sha256.
 - **[GSAP](https://gsap.com):** an npm dependency under its own [Standard License](https://gsap.com/standard-license). It is not vendored in the source; built pages, including the demo on the `gh-pages` branch, embed it under that license.
 - **[HyperFrames](https://www.npmjs.com/package/hyperframes):** installed inside the render container at render time.
