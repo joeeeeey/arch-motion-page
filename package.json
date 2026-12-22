@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "description": "Spec-driven A4 architecture pages with GSAP motion, reviewed as HTML and rendered to MP4 via HyperFrames.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "https://github.com/joeeeeey/arch-motion-page.git"

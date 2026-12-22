@@ -18,7 +18,7 @@
   <img alt="GSAP 3.15" src="https://img.shields.io/badge/motion-GSAP_3.15-0ae448">
   <img alt="HyperFrames" src="https://img.shields.io/badge/video-HyperFrames-3b6ff5">
   <img alt="Node 22+" src="https://img.shields.io/badge/node-%E2%89%A522-339933">
-  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-blue"></a>
+  <a href="LICENSE"><img alt="MITNC-1.0 (MIT + NO CLAUDE)" src="https://img.shields.io/badge/license-MITNC--1.0_%28MIT_%2B_NO_CLAUDE%29-blue"></a>
 </p>
 
 <p align="center">
@@ -162,7 +162,7 @@ spec.yaml ─▶ lib/spec.mjs                  校验、字数预算（中文字
 
 ## 致谢与许可
 
-- **代码与文档**：[MIT](LICENSE)。
+- **代码与文档**：[MITNC-1.0 (MIT + NO CLAUDE)](LICENSE)。
 - **字体**：
   - Tinos、Inter、JetBrains Mono 以 SIL Open Font License 1.1 随仓库分发，许可文本在 `vendor/fonts/`。
   - Noto Serif SC / Noto Sans SC（OFL）在构建时下载，用 sha256 锁定版本。
